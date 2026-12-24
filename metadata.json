@@ -1,0 +1,6 @@
+{
+  "name": "DriverNet",
+  "description": "Smart Acting Driver Network System connecting vehicle owners with trusted professional acting drivers for personal, family, corporate, medical, and outstation travel.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
